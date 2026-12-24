@@ -1,0 +1,50 @@
+name: GitHub-Profile-Summary-Cards
+
+on:
+  schedule:
+    # Daily at 02:17 UTC (10:17 Asia/Shanghai)
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-summary-cards
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: generate-profile-summary-cards
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate light theme cards (github)
+        uses: vn7n24fzkq/github-profile-summary-cards@b3a5e6338c3e18d17c57d7e5e14748681ae433b0 # v0.14.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: gagalo123
+          TIME_ZONE: Asia/Shanghai
+          THEME: github
+          AUTO_PUSH: false
+          EXCLUDE_REPOS: vscode,DouyinDataReview,Bald_Falcon,sakana,TrafficMonitor,L-BAND
+
+      - name: Generate dark theme cards (github_dark)
+        uses: vn7n24fzkq/github-profile-summary-cards@b3a5e6338c3e18d17c57d7e5e14748681ae433b0 # v0.14.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: gagalo123
+          TIME_ZONE: Asia/Shanghai
+          THEME: github_dark
+          AUTO_PUSH: false
+          EXCLUDE_REPOS: vscode,DouyinDataReview,Bald_Falcon,sakana,TrafficMonitor,L-BAND
+
+      - name: Commit updated SVG cards
+        uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
+        with:
+          commit_message: 'chore: update profile summary cards'
+          file_pattern: 'profile-summary-card-output/**/*.svg'
