@@ -17,3 +17,26 @@ Software engineer working in the internet industry, with a background in robotic
 
 - Reported and submitted a fix for multi-repo SCM visibility in [microsoft/vscode#334842](https://github.com/microsoft/vscode/issues/334842) / [PR #334845](https://github.com/microsoft/vscode/pull/334845) *(open)*.
 - Bug reports & diagnostics across developer and robotics ecosystems: `realsenseai/librealsense`, `huggingface/lerobot`, `dusty-nv/jetson-containers`, `agilexrobotics/piper_sdk`, `RoboStack`, and `github/CopilotForXcode`.
+
+### Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/dark/0-profile-details.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats/light/0-profile-details.svg">
+    <img alt="GitHub Profile Details" src="./assets/stats/light/0-profile-details.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/dark/2-most-commit-language.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats/light/2-most-commit-language.svg">
+    <img alt="Top Languages by Commit" src="./assets/stats/light/2-most-commit-language.svg" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/dark/4-productive-time.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats/light/4-productive-time.svg">
+    <img alt="Commits by Hour (Asia/Shanghai)" src="./assets/stats/light/4-productive-time.svg" width="49%">
+  </picture>
+</p>
