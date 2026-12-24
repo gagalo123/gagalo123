@@ -4,7 +4,7 @@ Software engineer working in the internet industry, with a background in robotic
 
 ### Live Products
 
-- **[ModelPulse (`wangliwang.space`)](https://wangliwang.space)** — Real-time AI model status, latency curves, outage tracking, DeepSeek 0.5x off-peak countdown, and model sunset dates across Claude, OpenAI, Gemini, xAI, DeepSeek, Qwen, GLM, and Kimi.
+- **[ModelPulse (`wangliwang.space`)](https://wangliwang.space)** — Real-time AI model status, latency curves, outage tracking, pricing/quota windows, and sunset dates across major AI providers.
 - **[Local Media Tools (`wangliwang.space/tools`)](https://wangliwang.space/tools/)** — 100% browser-local, zero-upload utilities for lossless audio transcoding and floating video watermarking ([VeilMark](https://wangliwang.space/tools/veilmark/)).
 
 ### Open-Source Projects
