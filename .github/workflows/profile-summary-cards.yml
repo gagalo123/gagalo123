@@ -32,6 +32,11 @@ jobs:
           AUTO_PUSH: false
           EXCLUDE_REPOS: vscode,DouyinDataReview,Bald_Falcon,sakana,TrafficMonitor,L-BAND
 
+      - name: Save light theme SVGs
+        run: |
+          mkdir -p assets/stats/light
+          cp profile-summary-card-output/github/*.svg assets/stats/light/
+
       - name: Generate dark theme cards (github_dark)
         uses: vn7n24fzkq/github-profile-summary-cards@b3a5e6338c3e18d17c57d7e5e14748681ae433b0 # v0.14.0
         env:
@@ -43,8 +48,14 @@ jobs:
           AUTO_PUSH: false
           EXCLUDE_REPOS: vscode,DouyinDataReview,Bald_Falcon,sakana,TrafficMonitor,L-BAND
 
+      - name: Save dark theme SVGs
+        run: |
+          mkdir -p assets/stats/dark
+          cp profile-summary-card-output/github_dark/*.svg assets/stats/dark/
+          rm -rf profile-summary-card-output
+
       - name: Commit updated SVG cards
         uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
         with:
           commit_message: 'chore: update profile summary cards'
-          file_pattern: 'profile-summary-card-output/**/*.svg'
+          file_pattern: 'assets/stats/**/*.svg'
